@@ -318,8 +318,6 @@ This guide provides brief instructions for installing SDL3 on various operating 
 
 ### Linux (Fedora)
 
-- **Using dnf**:
-
   ```bash
   sudo dnf install SDL3-devel
   sudo dnf install SDL3_ttf-devel
@@ -329,13 +327,11 @@ This guide provides brief instructions for installing SDL3 on various operating 
 
 ### Linux (Arch)
 
-- **Using paru**:
-
   ```bash
-  paru -S sdl3
-  paru -S sdl3_ttf
-  paru -S sdl3_image
-  paru -S sdl3_mixer
+  pacman -S sdl3
+  pacman -S sdl3_ttf
+  pacman -S sdl3_image
+  pacman -S sdl3_mixer
   ```
 
 ### Verifying Installation
